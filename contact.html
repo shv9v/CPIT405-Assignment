@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Shaden Saleh Alzahrani</title>
+  <!-- Required: external stylesheet named style.css. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Shaden Alzahrani</a>
+      <!-- Required: top navigation. Extra: CV and lab section dropdowns. -->
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="index.html"><img class="line-icon" src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/user-round.svg" width="20" height="20" alt="">About me</a>
+        <details class="nav-dropdown">
+          <summary><img class="line-icon" src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/file-text.svg" width="20" height="20" alt="">CV</summary>
+          <ul>
+            <li><a href="cv.html#cv-overview">CV overview</a></li>
+            <li><a href="cv.html#education">Education</a></li>
+            <li><a href="cv.html#skills">Technical skills</a></li>
+            <li><a href="cv.html#soft-skills">Soft skills</a></li>
+            <li><a href="cv.html#experience">Experience</a></li>
+            <li><a href="cv.html#projects">Projects</a></li>
+            <li><a href="contact.html">Contact details</a></li>
+          </ul>
+        </details>
+        <details class="nav-dropdown">
+          <summary><img class="line-icon" src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/flask-conical.svg" width="20" height="20" alt="">Labs</summary>
+          <ul>
+            <li><a href="labs.html#work">Labs overview</a></li>
+            <li><a href="https://shv9v.github.io/Cpit405/Labs/lab1.html">Lab 1</a></li>
+            <li><a href="https://shv9v.github.io/Cpit405/Labs/lab2.html">Lab 2</a></li>
+            <li><a href="https://shv9v.github.io/Cpit405/Labs/lab3.html">Lab 3</a></li>
+            <li><a href="https://shv9v.github.io/Cpit405/Labs/lab5.html">Lab 5</a></li>
+            <li><a href="https://shv9v.github.io/Cpit405/Labs/lab6/index.html">Lab 6</a></li>
+            <li><a href="https://shv9v.github.io/Cpit405/Labs/lab7.html">Lab 7</a></li>
+          </ul>
+        </details>
+        <a href="contact.html" aria-current="page"><img class="line-icon" src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mail.svg" width="20" height="20" alt="">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <!-- Required: contact page. -->
+    <section id="contact" tabindex="-1" class="page-title">
+      <p class="eyebrow">03 / Contact</p>
+      <h1>Let’s connect</h1>
+      <p class="intro">Send me a message about my coursework, design work, or projects.</p>
+    </section>
+    <div class="grid section">
+      <!-- Required: university mailto link and professional profile. -->
+      <section id="find-me" tabindex="-1" class="card">
+        <h2>Find me</h2>
+        <ul class="profile-links">
+          <li><a href="mailto:salzahrani1626@stu.kau.edu.sa"><img class="line-icon" src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mail.svg" width="20" height="20" alt="">salzahrani1626@stu.kau.edu.sa</a></li>
+          <li><a href="tel:+966566453199"><img class="line-icon" src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/phone.svg" width="20" height="20" alt="">+966 56 645 3199</a></li>
+          <li><a href="https://www.linkedin.com/in/shaden-saleh-66859727a/"><img class="line-icon" src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/linkedin.svg" width="20" height="20" alt="">Shaden Saleh Alzahrani ↗</a></li>
+          <li><a href="https://x.com/shv9v" aria-label="X profile @shv9v"><img class="line-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/x.svg" alt="" width="20" height="20"></a></li>
+        </ul>
+        <p>Jeddah, Saudi Arabia</p>
+      </section>
+      <!-- Required: contact form that sends submissions through FormSubmit. -->
+      <section class="card">
+        <h2>Send a message</h2>
+        <form action="https://formsubmit.co/salzahrani1626@stu.kau.edu.sa" method="post">
+          <input type="hidden" name="_subject" value="Portfolio inquiry">
+          <label for="visitor-name">Name</label>
+          <input id="visitor-name" name="name" autocomplete="name" required>
+          <label for="visitor-email">Email</label>
+          <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+          <label for="visitor-message">Message</label>
+          <textarea id="visitor-message" name="message" rows="5" required></textarea>
+          <button class="button" type="submit">Send message</button>
+        </form>
+        <!-- Extra: guidance for visitors who open the page directly from disk. -->
+        <p id="form-preview-note" hidden>Open the published website to submit this form.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Shaden Saleh Alzahrani · CPIT 405 Portfolio</p>
+    </div>
+  </footer>
+  <script defer src="top-nav.js"></script>
+  <script defer src="contact.js"></script>
+</body>
+</html>
+

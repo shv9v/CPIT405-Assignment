@@ -1,0 +1,599 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7faff;
+  color: #11264c;
+  font: 16px/1.65 system-ui,sans-serif;
+}
+
+.wrap {
+  width: min(1120px,calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #d7e4f5;
+}
+
+.bar, nav, .actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.bar {
+  justify-content: space-between;
+  min-height: 76px;
+  padding-block: 10px;
+}
+
+.brand {
+  font-family: Georgia,serif;
+  font-size: 1.35rem;
+  color: #11264c;
+  text-decoration: none;
+}
+
+nav {
+  gap: .3rem;
+}
+
+nav a {
+  padding: .4rem .7rem;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+nav a:hover, nav a[aria-current] {
+  background: #e9f2ff;
+}
+
+a {
+  color: #2056a5;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: #0a2d68;
+}
+
+:focus-visible {
+  outline: 3px solid #2464bc;
+  outline-offset: 4px;
+}
+
+main {
+  padding-block: 36px 64px;
+}
+
+.hero, .page-title {
+  background: linear-gradient(128deg,#b9d7ff 0%,#e1eeff 52%,#fff 100%);
+  border: 1px solid #d7e4f5;
+  border-radius: 30px;
+  padding: clamp(24px,6vw,76px);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: center;
+  gap: 36px;
+  min-height: 470px;
+}
+
+h1, h2, h3, p {
+  margin: 0 0 .65rem;
+}
+
+h1, h2 {
+  font-family: Georgia,serif;
+  font-weight: 500;
+  line-height: 1.06;
+}
+
+h1 {
+  font-size: clamp(2.65rem,7vw,5.8rem);
+  letter-spacing: -.05em;
+}
+
+h2 {
+  font-size: clamp(1.7rem,4vw,2.5rem);
+}
+
+h3 {
+  line-height: 1.25;
+}
+
+p {
+  color: #415877;
+}
+
+.eyebrow {
+  color: #214f91;
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  font-size: .75rem;
+  font-weight: 750;
+  margin-bottom: 1rem;
+}
+
+.intro {
+  max-width: 53ch;
+  font-size: 1.1rem;
+}
+
+.pill {
+  display: inline-block;
+  border: 1px solid #9bb9df;
+  background: #ffffffa8;
+  padding: .25rem .75rem;
+  border-radius: 999px;
+  font-size: .85rem;
+}
+
+.actions {
+  margin-top: 1rem;
+}
+
+.button {
+  display: inline-block;
+  border: 0;
+  border-radius: 10px;
+  padding: .7rem 1.1rem;
+  background: #153f7b;
+  color: white;
+  text-decoration: none;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #0a2855;
+  color: white;
+}
+
+.section {
+  margin-top: 36px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px;
+}
+
+.section>h2 {
+  margin-bottom: 1rem;
+}
+
+.card {
+  min-width: 0;
+  padding: clamp(20px,3vw,34px);
+  background: #fff;
+  border: 1px solid #d7e4f5;
+  border-radius: 19px;
+  box-shadow: 0 8px 28px #15447608;
+  overflow-wrap: anywhere;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.wide {
+  grid-column: 1/-1;
+}
+
+.timeline article+article {
+  border-top: 1px solid #d7e4f5;
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+
+form {
+  display: grid;
+  gap: .5rem;
+}
+
+input, textarea {
+  width: 100%;
+  border: 1px solid #a5b9d5;
+  border-radius: 8px;
+  padding: .65rem .75rem;
+  font: inherit;
+  color: #11264c;
+  background: #f9fbff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+label {
+  font-weight: 650;
+}
+
+form .button {
+  justify-self: start;
+  margin-top: .6rem;
+}
+
+footer {
+  border-top: 1px solid #d7e4f5;
+  padding: 24px 0;
+  background: #fff;
+}
+
+footer p {
+  margin: 0;
+  font-size: .9rem;
+}
+
+@media (max-width: 650px) {
+  .hero, .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .bar {
+    gap: .35rem;
+  }
+
+  nav a {
+    padding: .35rem .45rem;
+    font-size: .9rem;
+  }
+
+  main {
+    padding-top: 20px;
+  }
+}
+
+/* Required: consistent blue-and-white palette and hover feedback. */
+body {
+  background: linear-gradient(180deg, #eaf6ff, #fff 650px);
+}
+
+.card {
+  transition: background-color .2s, border-color .2s;
+}
+
+.card:hover,
+.card:focus-within,
+section:target {
+  background-color: #eef8ff;
+  border-color: #7faed3;
+}nav a:hover {
+  background: #d5eaf9;
+  color: #103d64;
+}
+
+/* Extra: sticky icon navigation and shortcuts to the current page's sections. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+section[id] {
+  scroll-margin-top: 155px;
+}/* Extra: coastal ombre with a CSS gull,
+shells,
+butterflies {
+  position: relative;
+  width: 270px;
+  max-width: 100%;
+  height: 285px;
+  justify-self: center;
+  overflow: hidden;
+  border: 5px solid #fff;
+  border-radius: 52% 52% 22px 22px;
+  background: linear-gradient(170deg, #fafcff 7%, #ccecff 47%, #75b8d5 49%, #3085ae 70%, #e3f3fa 93%);
+  box-shadow: 0 16px 35px #24568330;
+}
+
+/* Required: keep navigation and content readable on narrow screens. */
+@media (max-width: 650px) {
+  .site-header .bar {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}/* Extra: inline CV,
+lab {
+  position: static;
+  width: fit-content;
+  max-width: 100%;
+}
+
+article[id] {
+  scroll-margin-top: 155px;
+}
+
+article:target {
+  background: #eef8ff;
+  border-color: #7faed3;
+}
+
+/* Extra: contact links, skill logos, and the SJ Designs profile. */
+.profile-links,
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li,
+.business {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.skill-list li {
+  padding: .5rem;
+  border: 1px solid #d7e4f5;
+  border-radius: 8px;
+}
+
+.sj-logo {
+  width: clamp(90px, 18vw, 150px);
+  height: auto;
+  border-radius: 10px;
+}
+
+.project-title {
+  font-size: 1.65rem;
+}
+
+.button:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+/* Extra: visible section indexes, consistent line icons, and coastal photography. */
+[data-section-menu] {
+  display: block;
+}
+
+.index-heading {
+  font-size: 1.35rem;
+}
+
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  padding: 0;
+  list-style: none;
+}
+
+.jump-links a {
+  display: block;
+  border: 1px solid #a9cbe5;
+  background: #fff;
+}
+
+.jump-links a:hover,
+.jump-links a[aria-current="location"] {
+  background: #d5eaf9;
+}
+
+.line-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: .4rem;
+  filter: invert(22%) sepia(22%) saturate(1880%) hue-rotate(167deg);
+}
+
+/* Extra: primary menu positioned at the top right on desktop and mobile. */
+.site-header .bar {
+  flex-wrap: nowrap;
+}
+
+/* Extra: blend real ocean waves into the cover while keeping text legible. */
+.hero {
+  display: block;
+  background:
+    linear-gradient(90deg, #edf7ff 15%, #edf7fff2 40%, #d3e9f87a 72%, #d3e9f830),
+    url("https://images.unsplash.com/photo-1751862958705-bff0171f3319?auto=format&fit=crop&w=1600&q=85") center 58% / cover;
+}
+@media (max-width: 650px) {
+  .hero {
+    background-image:
+      linear-gradient(145deg, #edf7ff 25%, #edf7ffe0 70%, #d3e9f85c),
+      url("https://images.unsplash.com/photo-1751862958705-bff0171f3319?auto=format&fit=crop&w=900&q=85");
+  }
+}/* Extra: education identity,
+experience dates,
+and a visible JavaScript mark. */
+.education-title,
+.date-chip {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+.education-title img {
+  object-fit: contain;
+}
+.date-chip {
+  gap: .2rem;
+  background: #e5f2fb;
+  padding: .2rem .65rem;
+  border-radius: 999px;
+  font-size: .82rem;
+}
+.date-chip .line-icon {
+  width: 15px;
+  height: 15px;
+  margin-right: .2rem;
+}
+.js-logo {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: #f7df1e;
+  color: #181818;
+  font-weight: 800;
+}
+
+/* Extra: space and align the contact methods on the dedicated contact page. */
+.profile-links {
+  display: grid;
+  gap: .6rem;
+  margin: 1rem 0;
+}
+.profile-links a {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .65rem 0;
+  border-bottom: 1px solid #d7e4f5;
+  text-decoration: none;
+}
+.profile-links a:hover {
+  color: #0a2855;
+  background: #eef8ff;
+}
+.profile-links .line-icon {
+  flex: 0 0 20px;
+}
+
+/* Extra: a light coastal backdrop shared by all portfolio pages. */
+body {
+  background:
+    radial-gradient(ellipse at 8% 10%, #dceefb 0, transparent 34rem),
+    linear-gradient(160deg, #f4faff 0%, #fdfefe 52%, #e9f4fc 100%);
+}
+.site-header {
+  background: #f9fcfff5;
+}
+.hero,
+.page-title {
+  background:
+    linear-gradient(96deg, #f4faff 6%, #edf7fff2 42%, #cae7f875 100%),
+    url("https://images.unsplash.com/photo-1751862958705-bff0171f3319?auto=format&fit=crop&w=1600&q=85") center 60% / cover;
+  box-shadow: 0 18px 48px #163b6220;
+}
+.card {
+  background: #ffffffed;
+}
+.top-nav {
+  justify-content: flex-end;
+}
+.nav-dropdown {
+  position: relative;
+}
+.nav-dropdown summary {
+  cursor: pointer;
+  list-style: none;
+  padding: .4rem .7rem;
+  border-radius: 8px;
+  color: #2056a5;
+}
+.nav-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+.nav-dropdown summary::after {
+  content: "";
+  display: inline-block;
+  width: .38em;
+  height: .38em;
+  margin: 0 0 .2em .5em;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+.nav-dropdown[open] summary,
+.nav-dropdown summary:hover {
+  background: #e4f1fc;
+}
+.nav-dropdown ul {
+  position: absolute;
+  z-index: 3;
+  top: 100%;
+  right: 0;
+  min-width: 165px;
+  list-style: none;
+  margin: .35rem 0 0;
+  padding: .35rem;
+  background: #fff;
+  border: 1px solid #d7e4f5;
+  border-radius: 12px;
+  box-shadow: 0 14px 32px #193f6426;
+}
+.nav-dropdown ul a {
+  display: block;
+  white-space: nowrap;
+}
+@media (max-width: 650px) {
+  .site-header .bar {
+    flex-wrap: wrap;
+  }
+  .top-nav {
+    margin-left: auto;
+  }
+  .hero,
+  .page-title {
+    background-image:
+      linear-gradient(110deg, #f4faff 14%, #edf7ffed 65%, #cae7f884),
+      url("https://images.unsplash.com/photo-1751862958705-bff0171f3319?auto=format&fit=crop&w=900&q=85");
+  }
+}
+
+/* Extra: scrollable experience cards. */
+.experience-scroll {
+  max-height: 20rem;
+  overflow-y: auto;
+  scroll-snap-type: y proximity;
+  border: 1px solid #bfd9ec;
+  border-radius: 14px;
+  padding-inline: 1rem;
+  background: #f2f8fd;
+}
+.experience-scroll article {
+  scroll-snap-align: start;
+  padding: 1rem 0;
+}
+.experience-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 .65rem;
+}
+.experience-steps li {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
+  gap: .65rem;
+  margin-bottom: .55rem;
+}
+.experience-steps h3,
+.experience-steps p {
+  margin: 0;
+}
+.experience-scroll .date-chip {
+  display: inline-flex;
+  max-width: 100%;
+}
+
+/* Extra: space between the experience title and date. */
+.experience-steps .date-chip {
+  margin-top: .35rem;
+}
